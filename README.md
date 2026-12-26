@@ -7,3 +7,4 @@
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=orangutan-downgrade&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/map-legend?username=orangutan-downgrade&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
 </picture>
+ 
